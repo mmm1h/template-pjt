@@ -1,0 +1,17 @@
+# Godot 4.1+ editor cache and generated imports
+.godot/
+*.translation
+
+# .NET build outputs
+bin/
+obj/
+
+# IDE/editor state
+.vs/
+.vscode/
+.idea/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

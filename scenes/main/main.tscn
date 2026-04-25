@@ -1,0 +1,71 @@
+[gd_scene format=3]
+
+[node name="Main" type="Node"]
+
+[node name="Runtime" type="Node" parent="."]
+
+[node name="Services" type="Node" parent="Runtime"]
+
+[node name="WorldRoot" type="Node" parent="."]
+
+[node name="LevelRoot" type="Node" parent="WorldRoot"]
+
+[node name="EntityRoot" type="Node" parent="WorldRoot"]
+
+[node name="VFXRoot" type="Node" parent="WorldRoot"]
+
+[node name="DebugRoot" type="Node" parent="WorldRoot"]
+
+[node name="UIRoot" type="CanvasLayer" parent="."]
+
+[node name="ScreenLayer" type="Control" parent="UIRoot"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HudLayer" type="Control" parent="UIRoot"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupLayer" type="Control" parent="UIRoot"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ToastLayer" type="Control" parent="UIRoot"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SystemLayer" type="Control" parent="UIRoot"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AudioRoot" type="Node" parent="."]
+
+[node name="BgmRoot" type="Node" parent="AudioRoot"]
+
+[node name="SfxRoot" type="Node" parent="AudioRoot"]
+
+[node name="CameraRoot" type="Node" parent="."]
+
+[node name="MainCameraSlot" type="Node" parent="CameraRoot"]
+
+[node name="UICameraSlot" type="Node" parent="CameraRoot"]

@@ -1,0 +1,87 @@
+; Engine configuration file.
+; Edit through the Godot editor when possible, then review diffs carefully.
+
+config_version=5
+
+[application]
+
+config/name="Game"
+run/main_scene="res://scenes/main/main.tscn"
+config/features=PackedStringArray("4.6", "C#", "Forward Plus")
+
+[dotnet]
+
+project/assembly_name="Game"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[input]
+
+move_up={
+"deadzone": 0.5,
+"events": []
+}
+move_down={
+"deadzone": 0.5,
+"events": []
+}
+move_left={
+"deadzone": 0.5,
+"events": []
+}
+move_right={
+"deadzone": 0.5,
+"events": []
+}
+confirm={
+"deadzone": 0.5,
+"events": []
+}
+cancel={
+"deadzone": 0.5,
+"events": []
+}
+pause={
+"deadzone": 0.5,
+"events": []
+}
+
+[layer_names]
+
+2d_physics/layer_1="world"
+2d_physics/layer_2="actor"
+2d_physics/layer_3="interactable"
+2d_physics/layer_4="trigger"
+2d_physics/layer_5="hitbox"
+2d_physics/layer_6="hurtbox"
+2d_physics/layer_7="ui"
+2d_physics/layer_8="debug"
+3d_physics/layer_1="world"
+3d_physics/layer_2="actor"
+3d_physics/layer_3="interactable"
+3d_physics/layer_4="trigger"
+3d_physics/layer_5="hitbox"
+3d_physics/layer_6="hurtbox"
+3d_physics/layer_7="ui"
+3d_physics/layer_8="debug"
+2d_render/layer_1="world"
+2d_render/layer_2="actor"
+2d_render/layer_3="interactable"
+2d_render/layer_4="trigger"
+2d_render/layer_5="hitbox"
+2d_render/layer_6="hurtbox"
+2d_render/layer_7="ui"
+2d_render/layer_8="debug"
+3d_render/layer_1="world"
+3d_render/layer_2="actor"
+3d_render/layer_3="interactable"
+3d_render/layer_4="trigger"
+3d_render/layer_5="hitbox"
+3d_render/layer_6="hurtbox"
+3d_render/layer_7="ui"
+3d_render/layer_8="debug"
