@@ -2,6 +2,9 @@
 .godot/
 *.translation
 
+# Keep Godot import metadata and resource UIDs tracked.
+# Do not add *.import or *.uid here.
+
 # .NET build outputs
 bin/
 obj/
@@ -10,6 +13,12 @@ obj/
 .vs/
 .vscode/
 .idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.DotSettings.user
 
 # OS clutter
 .DS_Store
