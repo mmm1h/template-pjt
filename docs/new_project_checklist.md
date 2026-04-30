@@ -12,7 +12,7 @@ Use this when cloning the template into a real game project.
 ## Confirm Tooling
 
 - Install Godot 4.6.x .NET.
-- Install a .NET SDK that can build `net8.0`.
+- Install a .NET SDK that can build `net10.0`.
 - Run `git lfs install`.
 - Run `dotnet build Game.csproj`.
 

@@ -12,7 +12,7 @@ This template separates Godot `.tscn` files by intent:
 ## Requirements
 
 - Godot 4.6.x .NET editor.
-- .NET SDK that can build `net8.0`.
+- .NET SDK that can build `net10.0`.
 - Git LFS for binary art, audio, font, and 3D assets.
 
 This template does not include `global.json`; it avoids pinning a local .NET SDK version so new machines do not trip over missing SDKs. The Godot SDK version remains declared in `Game.csproj`.
